@@ -1,0 +1,125 @@
+/* 🌌 Dashboard Page Layout */
+.dashboard-page {
+  background: linear-gradient(135deg, #250046, #52007b);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 80px;
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 🧭 Main Container */
+.dashboard-container {
+  text-align: center;
+  max-width: 900px;
+  width: 90%;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* ✨ Header Text */
+.dashboard-container h1 {
+  font-size: 2rem;
+  color: #ff8c00;
+  margin-bottom: 10px;
+}
+
+.subtext {
+  color: #ccc;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.highlight {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #ffd166;
+  margin-bottom: 40px;
+}
+
+/* 🧩 Cards Layout */
+.dashboard-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+/* 💫 Individual Card Styling */
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  width: 260px;
+  height: 160px;
+  padding: 25px;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.card h2 {
+  font-size: 1.2rem;
+  color: #ff8c00;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #ddd;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+/* ✨ Hover Effect */
+.card:hover {
+  transform: translateY(-8px) scale(1.05);
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 20px #ff7a00;
+}
+
+/* 🔘 Logout Button */
+.logout-btn {
+  margin-top: 40px;
+  padding: 10px 25px;
+  background: #ff7a00;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+  background: #e36b00;
+  transform: scale(1.05);
+}
+
+/* 🌈 Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+  .dashboard-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 80%;
+  }
+}

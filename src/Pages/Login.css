@@ -1,0 +1,84 @@
+/* Page background */
+.signup-page {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #2b004f, #3f0a6b, #4c0c7d);
+  padding: 60px 20px;
+}
+
+/* Glass card */
+.signup-container {
+  width: 100%;
+  max-width: 400px;
+  background: rgba(255, 255, 255, 0.12); /* glass */
+  backdrop-filter: blur(18px);
+  border-radius: 18px;
+  padding: 45px 40px;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  color: #f8fafc;
+}
+
+/* Title */
+.signup-container h2 {
+  font-size: 30px;
+  color: #ff9800;
+  margin-bottom: 25px;
+}
+
+/* Inputs */
+.signup-container input {
+  width: 100%;
+  padding: 13px 15px;
+  margin-bottom: 16px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.95);
+  font-size: 14px;
+  color: #111827;
+}
+
+/* Input focus */
+.signup-container input:focus {
+  outline: 2px solid #ff9800;
+}
+
+/* Button */
+.signup-container button {
+  width: 100%;
+  background: linear-gradient(135deg, #ff9800, #fb8c00);
+  color: #1a1a1a;
+  border: none;
+  border-radius: 12px;
+  padding: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 6px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Hover */
+.signup-container button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.45);
+}
+
+/* Disabled */
+.signup-container button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .signup-container {
+    padding: 35px 26px;
+  }
+
+  .signup-container h2 {
+    font-size: 26px;
+  }
+}

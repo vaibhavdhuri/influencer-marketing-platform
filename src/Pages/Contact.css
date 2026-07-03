@@ -1,0 +1,121 @@
+/* Page background */
+.contact-page {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #2b004f, #3f0a6b, #4c0c7d);
+  padding: 60px 20px;
+}
+
+/* Main card */
+.contact-container {
+  width: 100%;
+  max-width: 460px; /* wider than before */
+  background: rgba(255, 255, 255, 0.12); /* lighter glass */
+  backdrop-filter: blur(16px);
+  border-radius: 20px;
+  padding: 48px 40px;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5);
+  color: #f8fafc;
+  text-align: center;
+}
+
+/* Title */
+.contact-container h2 {
+  color: #ff9800;
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+/* Subtitle */
+.contact-container p {
+  font-size: 14px;
+  color: #e5e7eb;
+  margin-bottom: 30px;
+}
+
+/* Form inputs */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 13px 15px;
+  margin-bottom: 16px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: #f8fafc;
+  font-size: 14px;
+  color: #111827;
+}
+
+.contact-form textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+/* Button */
+.contact-form button {
+  background: linear-gradient(135deg, #ff9800, #fb8c00);
+  color: #1a1a1a;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 32px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.contact-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Status message */
+.status {
+  margin-top: 16px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* Divider */
+.contact-details {
+  margin-top: 40px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+/* Get in touch title */
+.contact-details h3 {
+  color: #ff9800;
+  margin-bottom: 20px;
+}
+
+/* Contact info */
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-size: 13px;
+  color: #e5e7eb;
+}
+
+.contact-info div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.contact-info i {
+  color: #ff9800;
+  font-size: 16px;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .contact-container {
+    padding: 36px 26px;
+  }
+}

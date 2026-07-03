@@ -1,0 +1,92 @@
+/* Inbox page container */
+.inbox-page {
+  min-height: calc(100vh - 70px);
+  background: linear-gradient(135deg, #2b004f, #3f0a6b, #4c0c7d);
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #f8fafc;
+}
+
+/* Title */
+.inbox-page h2 {
+  font-size: 22px;
+  color: #ff9800;
+  margin-bottom: 6px;
+}
+
+/* Subtitle */
+.inbox-page p {
+  font-size: 13px;
+  color: #e5e7eb;
+  margin-bottom: 18px;
+}
+
+/* User list */
+.user-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  max-width: 600px;
+}
+
+/* Chat row */
+.user-item {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(14px);
+  border-radius: 12px;
+  padding: 12px 14px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+/* Hover animation */
+.user-item:hover {
+  background: rgba(255, 255, 255, 0.18);
+  transform: translateX(4px);
+}
+
+/* Username */
+.user-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #f8fafc;
+}
+
+/* Role badge */
+.user-role {
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 14px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+/* Brand badge */
+.user-role.brand {
+  background: rgba(255, 152, 0, 0.2);
+  color: #ff9800;
+  border: 1px solid rgba(255, 152, 0, 0.4);
+}
+
+/* Influencer badge */
+.user-role.influencer {
+  background: rgba(34, 197, 94, 0.2);
+  color: #22c55e;
+  border: 1px solid rgba(34, 197, 94, 0.4);
+}
+
+/* Scrollbar */
+.inbox-page::-webkit-scrollbar {
+  width: 6px;
+}
+
+.inbox-page::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 10px;
+}

@@ -1,0 +1,119 @@
+/* Page background */
+.about-page {
+  min-height: calc(100vh - 70px);
+  background: linear-gradient(135deg, #2a014a, #3b0664, #4b0b7a);
+  padding: 60px 20px;
+  color: #f1f5f9;
+}
+
+/* MAIN CONTENT WRAPPER */
+.about-wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* HERO */
+.about-hero-banner {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.about-hero-banner h1 {
+  color: #ff9800;
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.about-hero-banner p {
+  color: #e5e7eb;
+  font-size: 16px;
+}
+
+/* SECTION HEADINGS */
+.about-page h2 {
+  color: #ff9800;
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+/* TEXT SECTIONS */
+.about-intro,
+.about-story {
+  max-width: 800px;
+  margin: 0 auto 60px auto;
+  text-align: center;
+  color: #e5e7eb;
+  line-height: 1.7;
+}
+
+/* FEATURES */
+.about-features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  margin-bottom: 70px;
+}
+
+.feature-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border-radius: 14px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+}
+
+/* TEAM */
+.about-team {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.team-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.team-member {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border-radius: 14px;
+  padding: 25px;
+  width: 220px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+}
+
+/* CTA */
+.about-cta {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.about-cta button {
+  background: #ff9800;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 34px;
+  color: #1a1a1a;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.about-cta button:hover {
+  background: #fb8c00;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .about-features {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero-banner h1 {
+    font-size: 32px;
+  }
+}

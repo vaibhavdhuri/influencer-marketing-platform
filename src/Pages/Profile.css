@@ -1,0 +1,95 @@
+/* 🌈 Overall Page Layout */
+.profile-page {
+  background: linear-gradient(135deg, #250046, #52007b);
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* 📋 Profile Card Styling */
+.profile-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  width: 400px;
+  text-align: left;
+  line-height: 1.8;
+  backdrop-filter: blur(8px);
+  transition: transform 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-5px);
+}
+
+/* 🏷️ Titles and Text */
+.profile-card h2 {
+  color: #ff7a00;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.profile-card p {
+  margin: 10px 0;
+  font-size: 1rem;
+  color: #f0f0f0;
+}
+
+/* 🔙 Back Button */
+.back-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 10px 25px;
+  background: #ff7a00;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.back-btn:hover {
+  background: #e36b00;
+}
+.profile-card input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+.edit-btn, .save-btn, .cancel-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  color: white;
+}
+
+.edit-btn {
+  background-color: #ff7a00;
+}
+
+.save-btn {
+  background-color: #28a745;
+}
+
+.cancel-btn {
+  background-color: #dc3545;
+  margin-left: 10px;
+}
+
+.edit-btn:hover { background-color: #e36b00; }
+.save-btn:hover { background-color: #218838; }
+.cancel-btn:hover { background-color: #c82333; }

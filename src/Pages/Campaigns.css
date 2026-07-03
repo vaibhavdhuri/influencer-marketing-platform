@@ -1,0 +1,341 @@
+/* 🌌 Page Layout */
+.campaigns-page {
+  background: linear-gradient(135deg, #250046, #52007b);
+  min-height: 100vh;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 80px 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 🎯 Page Title */
+.campaigns-page h1 {
+  font-size: 2rem;
+  color: #ff8c00;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.campaigns-page h1::before {
+  content: "📣 ";
+}
+
+/* ✨ Section Headers */
+.campaigns-page h2 {
+  color: #ffd166;
+  font-size: 1.2rem;
+  margin: 20px 0;
+  text-align: center;
+}
+
+/* 🧩 Form Container */
+.campaign-form {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 600px;
+  margin: 30px auto;
+  animation: fadeIn 0.8s ease;
+}
+
+/* 🧾 Form Inputs */
+.campaign-form input,
+.campaign-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  font-size: 1rem;
+}
+
+.campaign-form textarea {
+  resize: none;
+  min-height: 80px;
+}
+
+.campaign-form input::placeholder,
+.campaign-form textarea::placeholder {
+  color: #ddd;
+}
+
+/* 🟧 Create Button */
+.campaign-form button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #ff7a00;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.campaign-form button:hover {
+  background: #e36b00;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ff7a00;
+}
+
+/* 📋 Campaign List */
+.campaign-list {
+  margin-top: 40px;
+  width: 100%;
+  max-width: 800px;
+  animation: fadeIn 1s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* 💫 Campaign Card */
+.campaign-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.campaign-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px #ff7a00;
+}
+
+/* 🔖 Badge */
+.role-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  padding: 5px 10px;
+  font-size: 0.75rem;
+  border-radius: 12px;
+  text-transform: uppercase;
+  font-weight: bold;
+  color: white;
+}
+
+.brand-badge {
+  background: #007bff;
+}
+
+.available-badge {
+  background: #ff9500;
+}
+
+/* 🧠 Campaign Info */
+.campaign-card h3 {
+  color: #ff8c00;
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+}
+
+.campaign-card p {
+  color: #ddd;
+  font-size: 0.95rem;
+  margin: 5px 0;
+}
+
+/* 🔘 Buttons */
+.action-btn {
+  background: #ff6600;
+  border: none;
+  color: white;
+  font-weight: bold;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.action-btn:hover {
+  background: #e36b00;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ff7a00;
+}
+
+.action-btn:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+/* ✅ Popup Message */
+.popup-message {
+  background: #ff6600;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-align: center;
+  margin-bottom: 20px;
+  animation: fadeInOut 2.5s ease-in-out;
+}
+
+/* 🎭 Popup Overlay for Applicants */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* 💬 Modal */
+.popup-modal {
+  background: #3b006b;
+  color: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 450px;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 0 20px rgba(255, 102, 0, 0.5);
+}
+
+.popup-modal h2 {
+  color: #ff7a00;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.popup-modal ul {
+  list-style: none;
+  padding: 0;
+}
+
+.popup-modal li {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.close-btn {
+  background: #ff6600;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 15px;
+  width: 100%;
+}
+
+.close-btn:hover {
+  background: #e65c00;
+}
+
+/* 🌈 Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInOut {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  10%, 90% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .campaign-form,
+  .campaign-card {
+    width: 90%;
+  }
+
+  .campaign-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .popup-modal {
+    width: 90%;
+  }
+}
+/* 🧍 Applicant Actions */
+.applicant-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+}
+
+/* 🏷️ Status Colors */
+.status-label {
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+.status-approved {
+  color: #66ff99;
+}
+
+.status-rejected {
+  color: #ff4d4d;
+}
+
+.status-pending {
+  color: #ffd166;
+}
+
+/* ✅ Approve/Reject Buttons */
+.approve-btn,
+.reject-btn {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  margin-left: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease-in-out;
+}
+
+.approve-btn {
+  background: #28a745;
+  color: white;
+}
+
+.reject-btn {
+  background: #dc3545;
+  color: white;
+}
+
+.approve-btn:hover {
+  background: #218838;
+  transform: scale(1.05);
+}
+
+.reject-btn:hover {
+  background: #c82333;
+  transform: scale(1.05);
+}
