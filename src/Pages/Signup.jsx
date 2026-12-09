@@ -55,7 +55,7 @@ const Signup = () => {
 
     try {
       const res = await axios.post(
-        "http://https://influencer-connect-api.onrender.com/api/auth/signup",
+        "https://influencer-connect-api.onrender.com/api/auth/signup",
         {
           name,
           email,

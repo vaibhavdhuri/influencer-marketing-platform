@@ -14,7 +14,7 @@ const VerifyOTP = () => {
   setLoading(true);
 
   try {
-    const res = await axios.post("http://https://influencer-connect-api.onrender.com/api/auth/verify-otp", {
+    const res = await axios.post("https://influencer-connect-api.onrender.com/api/auth/verify-otp", {
       email,
       otp,
     });

@@ -20,7 +20,7 @@ const Contact = () => {
     setStatus("Sending...");
 
     try {
-      await axios.post("http://https://influencer-connect-api.onrender.com/api/contact", formData);
+      await axios.post("https://influencer-connect-api.onrender.com/api/contact", formData);
       setStatus("✅ Message sent successfully!");
       setFormData({ name: "", email: "", message: "" });
     } catch (error) {

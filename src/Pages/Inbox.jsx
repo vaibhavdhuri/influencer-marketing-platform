@@ -18,7 +18,7 @@ const Inbox = () => {
 
       try {
         const res = await axios.get(
-          "http://https://influencer-connect-api.onrender.com/api/auth/all-users",
+          "https://influencer-connect-api.onrender.com/api/auth/all-users",
           {
             headers: { Authorization: `Bearer ${token}` },
           }

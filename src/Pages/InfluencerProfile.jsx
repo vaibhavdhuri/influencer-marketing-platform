@@ -12,7 +12,7 @@ const InfluencerProfile = () => {
   useEffect(() => {
     const fetchProfile = async () => {
       try {
-        const res = await axios.get("http://https://influencer-connect-api.onrender.com/api/auth/profile", {
+        const res = await axios.get("https://influencer-connect-api.onrender.com/api/auth/profile", {
           headers: { Authorization: `Bearer ${token}` },
         });
         setUser(res.data);
@@ -33,7 +33,7 @@ const InfluencerProfile = () => {
   const handleUpdate = async () => {
     try {
       const res = await axios.put(
-        "http://https://influencer-connect-api.onrender.com/api/auth/profile",
+        "https://influencer-connect-api.onrender.com/api/auth/profile",
         formData,
         {
           headers: { Authorization: `Bearer ${token}` },
