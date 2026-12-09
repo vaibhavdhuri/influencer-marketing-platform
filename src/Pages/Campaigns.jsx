@@ -3,7 +3,7 @@ import axios from "axios";
 import { io } from "socket.io-client";
 import "./Campaigns.css";
 
-const socket = io("http://localhost:5000");
+const socket = io("http://https://influencer-connect-api.onrender.com");
 
 const Campaigns = () => {
   const [campaigns, setCampaigns] = useState([]);
@@ -20,7 +20,7 @@ const Campaigns = () => {
   // 📥 Load campaigns
   const fetchCampaigns = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/campaigns");
+      const res = await axios.get("http://https://influencer-connect-api.onrender.com/api/campaigns");
       setCampaigns(res.data);
     } catch (err) {
       console.error("❌ Error loading campaigns:", err);
@@ -37,7 +37,7 @@ const Campaigns = () => {
 
     try {
       await axios.post(
-        "http://localhost:5000/api/campaigns",
+        "http://https://influencer-connect-api.onrender.com/api/campaigns",
         { title, description, budget },
         { headers: { Authorization: `Bearer ${token}` } }
       );
@@ -60,7 +60,7 @@ const Campaigns = () => {
 
     try {
       const res = await axios.post(
-        `http://localhost:5000/api/campaigns/${id}/apply`,
+        `http://https://influencer-connect-api.onrender.com/api/campaigns/${id}/apply`,
         {},
         { headers: { Authorization: `Bearer ${token}` } }
       );
@@ -78,7 +78,7 @@ const Campaigns = () => {
   const viewApplicants = async (campaignId) => {
     try {
       const res = await axios.get(
-        "http://localhost:5000/api/campaigns/my-campaigns",
+        "http://https://influencer-connect-api.onrender.com/api/campaigns/my-campaigns",
         { headers: { Authorization: `Bearer ${token}` } }
       );
 
@@ -93,7 +93,7 @@ const Campaigns = () => {
   const updateApplicantStatus = async (campaignId, influencerId, status) => {
     try {
       const res = await axios.patch(
-        `http://localhost:5000/api/campaigns/${campaignId}/applicants/${influencerId}`,
+        `http://https://influencer-connect-api.onrender.com/api/campaigns/${campaignId}/applicants/${influencerId}`,
         { status },
         { headers: { Authorization: `Bearer ${token}` } }
       );
@@ -116,7 +116,7 @@ const Campaigns = () => {
       socket.emit("sendMessage", messageData);
 
       await axios.post(
-        "http://localhost:5000/api/messages/notify",
+        "http://https://influencer-connect-api.onrender.com/api/messages/notify",
         {
           receiver: influencerId,
           content: notificationContent,

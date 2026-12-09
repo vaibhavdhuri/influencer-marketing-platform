@@ -11,7 +11,7 @@ function BrandProfile() {
   useEffect(() => {
     if (!token) return;
     axios
-      .get("http://localhost:5000/api/auth/profile", {
+      .get("http://https://influencer-connect-api.onrender.com/api/auth/profile", {
         headers: { Authorization: `Bearer ${token}` },
       })
       .then((res) => {
@@ -28,7 +28,7 @@ function BrandProfile() {
   const handleUpdate = async () => {
     try {
       const res = await axios.put(
-        "http://localhost:5000/api/auth/profile",
+        "http://https://influencer-connect-api.onrender.com/api/auth/profile",
         formData,
         {
           headers: { Authorization: `Bearer ${token}` },

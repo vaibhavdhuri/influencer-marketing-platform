@@ -8,7 +8,7 @@ const BrandCampaigns = () => {
 
   useEffect(() => {
     axios
-      .get("http://localhost:5000/api/campaigns/my-campaigns", {
+      .get("http://https://influencer-connect-api.onrender.com/api/campaigns/my-campaigns", {
         headers: { Authorization: `Bearer ${token}` },
       })
       .then((res) => setCampaigns(res.data))
@@ -19,7 +19,7 @@ const BrandCampaigns = () => {
   const handleApprove = async (campaignId, influencerId) => {
     try {
       await axios.patch(
-        `http://localhost:5000/api/campaigns/${campaignId}/applicants/${influencerId}`,
+        `http://https://influencer-connect-api.onrender.com/api/campaigns/${campaignId}/applicants/${influencerId}`,
         { status: "approved" },
         { headers: { Authorization: `Bearer ${token}` } }
       );
@@ -34,7 +34,7 @@ const BrandCampaigns = () => {
   const handleReject = async (campaignId, influencerId) => {
     try {
       await axios.patch(
-        `http://localhost:5000/api/campaigns/${campaignId}/applicants/${influencerId}`,
+        `http://https://influencer-connect-api.onrender.com/api/campaigns/${campaignId}/applicants/${influencerId}`,
         { status: "rejected" },
         { headers: { Authorization: `Bearer ${token}` } }
       );

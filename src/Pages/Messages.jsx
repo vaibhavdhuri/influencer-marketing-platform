@@ -4,7 +4,7 @@ import "./Messages.css";
 import { io } from "socket.io-client";
 import { useLocation } from "react-router-dom";
 
-const socket = io("http://localhost:5000"); // ✅ connect to backend socket server
+const socket = io("http://https://influencer-connect-api.onrender.com"); // ✅ connect to backend socket server
 
 const Messages = ({ receiverId: propReceiverId }) => {
   const [messages, setMessages] = useState([]);
@@ -30,7 +30,7 @@ const Messages = ({ receiverId: propReceiverId }) => {
     if (!receiverId) return;
     try {
       const res = await axios.get(
-        `http://localhost:5000/api/messages/${receiverId}`,
+        `http://https://influencer-connect-api.onrender.com/api/messages/${receiverId}`,
         { headers: { Authorization: `Bearer ${token}` } }
       );
       setMessages(res.data);
@@ -54,7 +54,7 @@ const Messages = ({ receiverId: propReceiverId }) => {
 
   try {
     await axios.post(
-      "http://localhost:5000/api/messages",
+      "http://https://influencer-connect-api.onrender.com/api/messages",
       { receiver: receiverId, content },
       { headers: { Authorization: `Bearer ${token}` } }
     );

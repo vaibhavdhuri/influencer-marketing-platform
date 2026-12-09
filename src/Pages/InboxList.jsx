@@ -13,7 +13,7 @@ const InboxList = () => {
   useEffect(() => {
     const fetchUsers = async () => {
       try {
-        const res = await axios.get("http://localhost:5000/api/auth/all-users", {
+        const res = await axios.get("http://https://influencer-connect-api.onrender.com/api/auth/all-users", {
           headers: { Authorization: `Bearer ${token}` },
         });
         const otherUsers = res.data.filter((u) => u._id !== user.id);

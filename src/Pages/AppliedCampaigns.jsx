@@ -8,7 +8,7 @@ const AppliedCampaigns = () => {
     const fetchApplied = async () => {
       try {
         const res = await axios.get(
-          "http://localhost:5000/api/campaigns/applied",
+          "http://https://influencer-connect-api.onrender.com/api/campaigns/applied",
           {
             headers: {
               Authorization: `Bearer ${localStorage.getItem("token")}`,
